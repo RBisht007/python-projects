@@ -1,0 +1,8 @@
+venv/
+.venv/
+.github/
+.vscode/
+pycache/
+*.pyc
+.env
+session.json
