@@ -6,3 +6,6 @@ pycache/
 *.pyc
 .env
 session.json
+*.jpg
+*.png
+logs/
