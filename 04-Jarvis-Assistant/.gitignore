@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.github/
+leon_data.json
+jarvis_data.json
+screenshots/
