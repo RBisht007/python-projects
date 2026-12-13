@@ -3,10 +3,9 @@ from pathlib import Path
 from dotenv import load_dotenv
 from instagrapi import Client
 
-load_dotenv()
+load_dotenv()   #  i added this line to load environment variables from a .env file
 
-SESSION_FILE = Path("session.json")
-
+SESSION_FILE = Path("session.json")  #File to store session data 
 
 def get_client() -> Client:
     """Log in to Instagram using session ID or saved session."""
@@ -38,7 +37,6 @@ def follow_user(cl: Client, username: str) -> None:
     user_id = cl.user_id_from_username(username)
     cl.user_follow(user_id)
     print(f"Followed: {username}")
-
 
 def unfollow_user(cl: Client, username: str) -> None:
     user_id = cl.user_id_from_username(username)
@@ -72,5 +70,5 @@ def print_following(cl: Client, username: str, limit: int = 10) -> None:
     user_id = cl.user_id_from_username(username)
     following = cl.user_following(user_id, amount=limit)
     print(f"\nShowing up to {limit} accounts {username} is following:")
-    for user in following.values():
+    for user in following.values(): 
         print(f"- {user.username} ({user.full_name})")
